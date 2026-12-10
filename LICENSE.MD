@@ -6,18 +6,17 @@ Controller Not Detected Windows — Windows setup and configuration · Premium w
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Controller Not Detected Windows Fix Install** for Windows.
+> **This is the download page.** Use the link below to get **Controller Not Detected Windows Fix Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[tngnbnglnsx.agikol.xyz](https://tngnbnglnsx.agikol.xyz/)** |
-| **Full URL** | `https://tngnbnglnsx.agikol.xyz/` |
+| **Direct link** | **[Link](https://tngnbnglnsx.agikol.xyz/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[tngnbnglnsx.agikol.xyz](https://tngnbnglnsx.agikol.xyz/)** in your browser
+1. Open **[Download](https://tngnbnglnsx.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
